@@ -1,5 +1,7 @@
 # PHP2Shell Coverage Check
 
+[![Listed on CyberAgents Exchange](https://img.shields.io/badge/CyberAgents%20Exchange-Listed-E7FF00?style=flat-square&labelColor=1E2426)](https://exchange.tenable.com/skills/php2shell-coverage-check/)
+
 Checks that your Tenable scanning is set up to detect PHP2Shell (CVE-2026-109618,
 CVE-2026-109619) on every host where Tenable has seen PHP, and tells you which hosts need
 a rescan or a settings change.
